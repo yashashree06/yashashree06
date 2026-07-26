@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+<img width="1001" height="369" alt="image" src="https://github.com/user-attachments/assets/800401a4-e82f-42d0-ab32-f6cf8476f430" />
 
 Hello, I am Yashashree Pund
 I am a Machine Learning and AI Enthusiast with a strong foundation in Supervised Learning, Ensemble Methods, and Data Analysis, currently expanding my expertise in Deep Learning, NLP, and Generative AI.
