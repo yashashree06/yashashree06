@@ -1,5 +1,5 @@
 Hello, I am Yashashree Pund
-I am a Machine Learning and AI Enthusiast with a strong foundation in Supervised Learning, Ensemble Methods, and Data Analysis, currently expanding my expertise in Deep Learning, Computer Vision, NLP, and Generative AI.
+I am a Machine Learning and AI Enthusiast with a strong foundation in Supervised Learning, Ensemble Methods, and Data Analysis, currently expanding my expertise in Deep Learning, NLP, and Generative AI.
 
 🎓 M.Tech at IIT Madras  |  B.Tech from IIT Tirupati
 ✨ Student of life — I believe every day is a learning opportunity
