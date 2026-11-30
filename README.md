@@ -5,7 +5,7 @@ I am a Machine Learning and AI Enthusiast with a strong foundation in Supervised
 
 🎓 M.Tech at IIT Madras  |  B.Tech from IIT Tirupati
 ✨ Student of life — I believe every day is a learning opportunity
-🌱 Currently deepening my skills in Deep Learning, Computer Vision, NLP, and Generative AI
+🌱 Currently deepening my skills in Deep Learning, Computer Vision,LLM, and Generative AI
 🧠 Strong foundation in Supervised Learning, Ensemble Methods, and Data Analysis
 🛠️ Building practical, end-to-end AI projects to solve real-world problems
 💡 I enjoy solving real-world problems through data-driven solutions
